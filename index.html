@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>محضر اجتماع النشاط الطلابي</title><style>
+:root{--green:#075b49;--deep:#0d3744;--ink:#1b3136;--muted:#5a7075;--line:#a7bdc1;--sage:#eef7f4}
+*{box-sizing:border-box}html{background:#edf2f1}body{margin:0;color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.65}
+.toolbar{position:sticky;top:0;z-index:10;background:#0d3744;color:white;display:flex;justify-content:center;align-items:center;gap:14px;padding:12px 16px;flex-wrap:wrap}
+.toolbar strong{font-size:15px}.toolbar span{font-size:12px;color:#d6e8e8}.toolbar button{font-family:inherit;border:0;border-radius:6px;background:#fff;color:#0d3744;font-weight:bold;padding:9px 14px;cursor:pointer}
+.sheet{position:relative;width:210mm;min-height:297mm;margin:20px auto;background:#fff;box-shadow:0 6px 26px #153b4429;padding:0 15mm 25mm;overflow:hidden}
+.mast{height:55mm;margin:0 -15mm 6mm;position:relative;background:#0d3744}
+.header{display:block;width:100%;height:55mm;object-fit:fill}
+.institution{position:absolute;top:10mm;left:14mm;max-width:103mm;text-align:right;color:white;font-size:12px;line-height:1.85;font-weight:bold}
+.institution .school{font-size:15px;color:#fff}
+.title{margin:2mm 0 4mm;text-align:center;color:#0d3744;font-size:19px;font-weight:800}
+.intro{font-size:12px;line-height:2;text-align:center;font-weight:500;margin:0 0 3mm}.intro>div:first-child{font-weight:600}
+.line{margin:1mm 0}.meeting{margin:1mm 0}
+.edit{display:inline-block;background:#eef7f4;border-bottom:1px dashed #4e9482;padding:0 5px;min-width:52px;outline-offset:2px;color:#0d5146;font-weight:700}
+.edit:focus,[contenteditable]:focus{outline:2px solid #4e9482;background:white!important}.inline{min-width:70px;text-align:center}.date{min-width:100px;text-align:center}
+.table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px;text-align:center;margin:3mm 0;direction:rtl}
+.table th{background:#0d3744;color:white;font-size:12px;font-weight:700;padding:6px 4px;border:1px solid #0d3744}
+.table td{border:1px solid #a7bdc1;padding:5px 6px;height:30px;vertical-align:middle;font-weight:500;overflow-wrap:anywhere;white-space:pre-wrap}
+.table tbody tr:nth-child(even) td{background:#f7faf9}.table tbody td:first-child{font-weight:bold;color:#0d3744;background:#eaf2f1}.table td[contenteditable]{background:#f1f8f6;cursor:text}.table tbody tr:nth-child(even) td[contenteditable]{background:#eaf4f1}
+.end{text-align:center;margin:3mm 0;font-size:12px;font-weight:600;line-height:1.8}
+.footer{position:absolute;bottom:0;left:0;width:210mm;height:18mm;object-fit:fill}
+.hint{font-size:12px;color:#496153;text-align:center;margin:0 auto 20px;max-width:720px}
+@page{size:A4 portrait;margin:0}
+@media print{html,body{background:white!important}.toolbar,.hint{display:none!important}.sheet{margin:0;width:210mm;height:297mm;min-height:297mm;border:0;box-shadow:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}.edit{background:transparent!important;border:0;border-bottom:1px dotted #aaa!important}.table td[contenteditable]{background:transparent!important}}
+@media(max-width:850px){.sheet{width:210mm;transform:scale(var(--scale,.72));transform-origin:top right;margin:12px 0 calc(-297mm * (1 - var(--scale,.72))) auto}.toolbar{position:relative}}
+
+/* Refinements: official letterhead, restrained palette, accessible text */
+:root{--deep:#0b3541;--green:#116a5b;--line:#8da7a9;--sage:#f1f8f6}
+.sheet{box-shadow:0 8px 30px #173b4424}
+.institution{top:11mm;left:14mm;max-width:100mm;font-size:12.5px;line-height:1.9;text-shadow:0 1px 1px #0003}
+.institution .school{font-size:14px}
+.title{font-size:19px;font-weight:800;margin:1mm 0 4mm;padding:2mm 0;border-bottom:1px solid #b5c9c9}
+.intro{font-size:12.2px;line-height:1.95}
+.table{font-size:12px;margin:3.5mm 0}
+.table th{background:#0b3541;border-color:#0b3541;padding:7px 5px}
+.table td{border-color:#9fb5b7;height:32px;padding:5px 7px}
+.table td[contenteditable]{background:#f2f8f6}
+.table tbody tr:nth-child(even) td[contenteditable]{background:#ebf4f1}
+.table tbody td:first-child{background:#e7f0ee;color:#0b3541}
+.toolbar button:hover{background:#dceee9}
+@media print{.sheet{box-shadow:none}.table th{background:#0b3541!important;color:white!important}.table td[contenteditable]{background:#f5faf8!important}.edit{background:#f5faf8!important;border-bottom:1px solid #aec3c0!important}}
+</style></head><body><div class="toolbar"><strong>محضر اجتماع النشاط الطلابي</strong><span>عدّل اليوم والساعة ومحتويات الجدولين فقط</span><button onclick="window.print()">طباعة / حفظ PDF</button><button onclick="resetForm()">إعادة النموذج الأصلي</button></div><main class="sheet"><div class="mast"><img class="header" src="header.png" alt="ترويسة وزارة التعليم"/><div class="institution">الإدارة العامة للتعليم بمحافظة الأحساء<div class="school">مدرسة هشام بن عبد الملك الثانوية</div></div></div><div class="title">الاجتماع ( 3 ) النشاط الطلابي</div><section class="intro"><div>الحمد لله رب العالمين وصلى الله على نبينا محمد وعلى آله وصحبه أجمعين وبعد</div><div class="line meeting">أنه في تمام الساعة ( <span class="edit inline" contenteditable="true" data-field="start">9 صباحاً</span> ) يوم <span class="edit inline" contenteditable="true" data-field="day">الأحد</span> <span class="fixed-date">1448/7/11هـ</span> تم بحمد الله عقد اجتماع ( النشاط الطلابي )</div><div>وتمت مناقشة وتبادل الآراء التطويرية وعليه تمت التوصيات بالتالي:</div></section><table aria-label="التوصيات" class="table"><colgroup><col style="width:6%"/><col style="width:94%"/></colgroup><thead><tr><th>م</th><th>التوصية</th></tr></thead><tbody><tr><td>1</td><td contenteditable="true" data-field="r1">مراجعة جميع ما تم تنفيذه من برامج</td></tr><tr><td>2</td><td contenteditable="true" data-field="r2">تكريم الطلاب المتميزين</td></tr><tr><td>3</td><td contenteditable="true" data-field="r3">وضع تصور عام لأهم البرامج للفصل الدراسي الثاني وفق الخطط المرسلة والبرامج المعتمدة</td></tr></tbody></table><div class="end">وانتهى الاجتماع في تمام الساعة ( <span class="edit inline" contenteditable="true" data-field="end">العاشرة صباحاً</span> ) بالشكر لجميع الحاضرين</div><table aria-label="الحاضرون" class="table"><colgroup><col style="width:6%"/><col style="width:43%"/><col style="width:25%"/><col style="width:26%"/></colgroup><thead><tr><th>م</th><th>الاسم</th><th>الوصف الوظيفي</th><th>التوقيع</th></tr></thead><tbody>
+<tr><td>1</td><td contenteditable="true" data-field="n1">مبارك العرجاني</td><td contenteditable="true" data-field="j1">مدير المدرسة</td><td contenteditable="true" data-field="s1"></td></tr>
+<tr><td>2</td><td contenteditable="true" data-field="n2">فهد الجغيمان</td><td contenteditable="true" data-field="j2">وكيل شؤون الطلاب</td><td contenteditable="true" data-field="s2"></td></tr>
+<tr><td>3</td><td contenteditable="true" data-field="n3">عبدالعظيم العليوي</td><td contenteditable="true" data-field="j3">رائد النشاط</td><td contenteditable="true" data-field="s3"></td></tr>
+<tr><td>4</td><td contenteditable="true" data-field="n4">سامي الحميد</td><td contenteditable="true" data-field="j4">موجه طلابي</td><td contenteditable="true" data-field="s4"></td></tr>
+<tr><td>5</td><td contenteditable="true" data-field="n5">أيمن الشريف</td><td contenteditable="true" data-field="j5">معلم</td><td contenteditable="true" data-field="s5"></td></tr>
+<tr><td>6</td><td contenteditable="true" data-field="n6">محمد الغانم</td><td contenteditable="true" data-field="j6">معلم</td><td contenteditable="true" data-field="s6"></td></tr>
+<tr><td>7</td><td contenteditable="true" data-field="n7">عمر عبدالكريم</td><td contenteditable="true" data-field="j7">معلم</td><td contenteditable="true" data-field="s7"></td></tr></tbody></table><img alt="الشريط السفلي للهوية" class="footer" src="footer.png"/></main><div class="hint">كل شخص يعدّل نسخته الخاصة في المتصفح. لا تُرسل التغييرات إلى الآخرين. استخدم الطباعة لحفظ نسختك PDF.</div><script>
+const defaults={};document.querySelectorAll('[data-field]').forEach(el=>defaults[el.dataset.field]=el.innerText);function resetForm(){if(confirm('استعادة بيانات النموذج الأصلي؟'))document.querySelectorAll('[data-field]').forEach(el=>el.innerText=defaults[el.dataset.field])}
+
+const draftKey='hisham-meeting-form-final-v2';
+try{const saved=JSON.parse(localStorage.getItem(draftKey)||'null');if(saved)document.querySelectorAll('[data-field]').forEach(el=>{if(Object.prototype.hasOwnProperty.call(saved,el.dataset.field))el.innerText=saved[el.dataset.field]})}catch(e){}
+let saveTimer;document.addEventListener('input',e=>{if(!e.target.closest('[data-field]'))return;clearTimeout(saveTimer);saveTimer=setTimeout(()=>{const values={};document.querySelectorAll('[data-field]').forEach(el=>values[el.dataset.field]=el.innerText);try{localStorage.setItem(draftKey,JSON.stringify(values))}catch(e){}},250)});
+const oldReset=resetForm;resetForm=function(){if(confirm('استعادة بيانات النموذج الأصلي؟')){document.querySelectorAll('[data-field]').forEach(el=>el.innerText=defaults[el.dataset.field]);localStorage.removeItem(draftKey)}};
+</script><script>function fitPage(){const s=Math.min(1,(window.innerWidth-16)/794);document.documentElement.style.setProperty('--scale',s.toFixed(3))}addEventListener('resize',fitPage);fitPage();</script></body></html>
