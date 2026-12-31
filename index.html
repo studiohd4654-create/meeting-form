@@ -42,9 +42,9 @@
 @media print{.sheet{box-shadow:none}.table th{background:#0b3541!important;color:white!important}.table td[contenteditable]{background:#f5faf8!important}.edit{background:#f5faf8!important;border-bottom:1px solid #aec3c0!important}}
 .calendar-label{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#d6e8e8}.calendar-label input{font-family:inherit;border:0;border-radius:6px;padding:8px 10px;color:#0d3744;background:white;cursor:pointer;direction:ltr}.meeting-field{cursor:text;max-width:100%;overflow-wrap:anywhere}.meeting-number{min-width:26px;text-align:center}.title .meeting-field{font-weight:inherit}
 @media print{.meeting-field{color:inherit!important;background:transparent!important;border:0!important;padding:0!important;min-width:0!important;outline:0!important}}
-.recommendation-controls{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin:2mm 0 -1mm;font-size:12px}.recommendation-controls button,.recommendation-controls select{font:inherit;border:1px solid #9fb5b7;border-radius:5px;background:#fff;color:#0b3541;padding:6px 10px;min-height:32px}.recommendation-controls button{cursor:pointer;font-weight:bold}.recommendation-controls button:hover{background:#eaf4f1}.recommendation-controls button:disabled{opacity:.5;cursor:default}.recommendation-controls .delete-recommendation{color:#a22c35}.recommendation-controls .add-recommendation{color:#075b49}.recommendation-controls select{max-width:140px}.recommendation-controls button:focus-visible,.recommendation-controls select:focus-visible{outline:2px solid #4e9482;outline-offset:2px}
-@media print{.recommendation-controls{display:none!important}.sheet{height:auto;min-height:297mm;overflow:visible;transform:none!important;margin:0!important}.table tr{break-inside:avoid;page-break-inside:avoid}.table thead{display:table-header-group}}
-</style></head><body><div class="toolbar"><strong>محضر اجتماع</strong><span>اضغط على الحقول المظللة لتعديلها</span><label class="calendar-label" for="meeting-calendar">اختيار التاريخ الميلادي <input id="meeting-calendar" type="date" aria-label="اختر التاريخ الميلادي لتحويله إلى هجري"/></label><button onclick="window.print()">طباعة / حفظ PDF</button><button onclick="resetForm()">إعادة النموذج الأصلي</button></div><main class="sheet"><div class="mast"><img class="header" src="header.png" alt="ترويسة وزارة التعليم"/><div class="institution">الإدارة العامة للتعليم بمحافظة الأحساء<div class="school">مدرسة هشام بن عبد الملك الثانوية</div></div></div><div class="title">الاجتماع ( <span class="edit meeting-field meeting-number" contenteditable="plaintext-only" role="textbox" aria-label="رقم الاجتماع" data-field="meetingNumber" inputmode="numeric">3</span> ) <span class="edit meeting-field" contenteditable="plaintext-only" role="textbox" aria-label="عنوان الاجتماع الرئيسي" data-field="meetingTitle">النشاط الطلابي</span></div><section class="intro"><div>الحمد لله رب العالمين وصلى الله على نبينا محمد وعلى آله وصحبه أجمعين وبعد</div><div class="line meeting">أنه في تمام الساعة ( <span class="edit inline" contenteditable="true" data-field="start">9 صباحاً</span> ) يوم <span class="edit inline" contenteditable="true" data-field="day">الأحد</span> <span class="edit meeting-field date" contenteditable="plaintext-only" role="textbox" aria-label="التاريخ الهجري (يمكن كتابته يدوياً)" data-field="meetingDate">1448/7/11هـ</span> تم بحمد الله عقد اجتماع ( <span class="edit meeting-field" contenteditable="plaintext-only" role="textbox" aria-label="عنوان الاجتماع داخل المحضر" data-field="meetingSubject">النشاط الطلابي</span> )</div><div>وتمت مناقشة وتبادل الآراء التطويرية وعليه تمت التوصيات بالتالي:</div></section><div class="recommendation-controls" role="group" aria-label="إدارة صفوف التوصيات"><button class="add-recommendation" type="button" id="add-recommendation">+ إضافة صف</button><select id="recommendation-select" aria-label="الصف المراد حذفه"><option value="">حدد الصف</option></select><button class="delete-recommendation" type="button" id="delete-recommendation" disabled>حذف الصف المحدد</button></div><table id="recommendations" aria-label="التوصيات" class="table"><colgroup><col style="width:6%"/><col style="width:94%"/></colgroup><thead><tr><th>م</th><th>التوصية</th></tr></thead><tbody><tr><td>1</td><td contenteditable="true" data-field="r1">مراجعة جميع ما تم تنفيذه من برامج</td></tr><tr><td>2</td><td contenteditable="true" data-field="r2">تكريم الطلاب المتميزين</td></tr><tr><td>3</td><td contenteditable="true" data-field="r3">وضع تصور عام لأهم البرامج للفصل الدراسي الثاني وفق الخطط المرسلة والبرامج المعتمدة</td></tr></tbody></table><div class="end">وانتهى الاجتماع في تمام الساعة ( <span class="edit inline" contenteditable="true" data-field="end">العاشرة صباحاً</span> ) بالشكر لجميع الحاضرين</div><table aria-label="الحاضرون" class="table"><colgroup><col style="width:6%"/><col style="width:43%"/><col style="width:25%"/><col style="width:26%"/></colgroup><thead><tr><th>م</th><th>الاسم</th><th>الوصف الوظيفي</th><th>التوقيع</th></tr></thead><tbody>
+.row-controls{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin:2mm 0 -1mm;font-size:12px}.row-controls button,.row-controls select{font:inherit;border:1px solid #9fb5b7;border-radius:5px;background:#fff;color:#0b3541;padding:6px 10px;min-height:32px}.row-controls button{cursor:pointer;font-weight:bold}.row-controls button:hover{background:#eaf4f1}.row-controls button:disabled{opacity:.5;cursor:default}.row-controls .delete-recommendation{color:#a22c35}.row-controls .add-recommendation{color:#075b49}.row-controls select{max-width:140px}.row-controls button:focus-visible,.row-controls select:focus-visible{outline:2px solid #4e9482;outline-offset:2px}
+@media print{.row-controls{display:none!important}.sheet{height:auto;min-height:297mm;overflow:visible;transform:none!important;margin:0!important}.table tr{break-inside:avoid;page-break-inside:avoid}.table thead{display:table-header-group}}
+</style></head><body><div class="toolbar"><strong>محضر اجتماع</strong><span>اضغط على الحقول المظللة لتعديلها</span><label class="calendar-label" for="meeting-calendar">اختيار التاريخ الميلادي <input id="meeting-calendar" type="date" aria-label="اختر التاريخ الميلادي لتحويله إلى هجري"/></label><button onclick="window.print()">طباعة / حفظ PDF</button><button onclick="resetForm()">إعادة النموذج الأصلي</button></div><main class="sheet"><div class="mast"><img class="header" src="header.png" alt="ترويسة وزارة التعليم"/><div class="institution">الإدارة العامة للتعليم بمحافظة الأحساء<div class="school">مدرسة هشام بن عبد الملك الثانوية</div></div></div><div class="title">الاجتماع ( <span class="edit meeting-field meeting-number" contenteditable="plaintext-only" role="textbox" aria-label="رقم الاجتماع" data-field="meetingNumber" inputmode="numeric">3</span> ) <span class="edit meeting-field" contenteditable="plaintext-only" role="textbox" aria-label="عنوان الاجتماع الرئيسي" data-field="meetingTitle">النشاط الطلابي</span></div><section class="intro"><div>الحمد لله رب العالمين وصلى الله على نبينا محمد وعلى آله وصحبه أجمعين وبعد</div><div class="line meeting">أنه في تمام الساعة ( <span class="edit inline" contenteditable="true" data-field="start">9 صباحاً</span> ) يوم <span class="edit inline" contenteditable="true" data-field="day">الأحد</span> <span class="edit meeting-field date" contenteditable="plaintext-only" role="textbox" aria-label="التاريخ الهجري (يمكن كتابته يدوياً)" data-field="meetingDate">1448/7/11هـ</span> تم بحمد الله عقد اجتماع ( <span class="edit meeting-field" contenteditable="plaintext-only" role="textbox" aria-label="عنوان الاجتماع داخل المحضر" data-field="meetingSubject">النشاط الطلابي</span> )</div><div>وتمت مناقشة وتبادل الآراء التطويرية وعليه تمت التوصيات بالتالي:</div></section><div class="row-controls" role="group" aria-label="إدارة صفوف التوصيات"><button class="add-recommendation" type="button" id="add-recommendation">+ إضافة صف</button><select id="recommendation-select" aria-label="الصف المراد حذفه"><option value="">حدد الصف</option></select><button class="delete-recommendation" type="button" id="delete-recommendation" disabled>حذف الصف المحدد</button></div><table id="recommendations" aria-label="التوصيات" class="table"><colgroup><col style="width:6%"/><col style="width:94%"/></colgroup><thead><tr><th>م</th><th>التوصية</th></tr></thead><tbody><tr><td>1</td><td contenteditable="true" data-field="r1">مراجعة جميع ما تم تنفيذه من برامج</td></tr><tr><td>2</td><td contenteditable="true" data-field="r2">تكريم الطلاب المتميزين</td></tr><tr><td>3</td><td contenteditable="true" data-field="r3">وضع تصور عام لأهم البرامج للفصل الدراسي الثاني وفق الخطط المرسلة والبرامج المعتمدة</td></tr></tbody></table><div class="end">وانتهى الاجتماع في تمام الساعة ( <span class="edit inline" contenteditable="true" data-field="end">العاشرة صباحاً</span> ) بالشكر لجميع الحاضرين</div><div class="row-controls" role="group" aria-label="إدارة صفوف الحاضرين"><button class="add-recommendation" type="button" id="add-attendee">+ إضافة صف</button><select id="attendee-select" aria-label="صف الحاضر المراد حذفه"><option value="">حدد الصف</option></select><button class="delete-recommendation" type="button" id="delete-attendee" disabled>حذف الصف المحدد</button></div><table id="attendees" aria-label="الحاضرون" class="table"><colgroup><col style="width:6%"/><col style="width:43%"/><col style="width:25%"/><col style="width:26%"/></colgroup><thead><tr><th>م</th><th>الاسم</th><th>الوصف الوظيفي</th><th>التوقيع</th></tr></thead><tbody>
 <tr><td>1</td><td contenteditable="true" data-field="n1">مبارك العرجاني</td><td contenteditable="true" data-field="j1">مدير المدرسة</td><td contenteditable="true" data-field="s1"></td></tr>
 <tr><td>2</td><td contenteditable="true" data-field="n2">فهد الجغيمان</td><td contenteditable="true" data-field="j2">وكيل شؤون الطلاب</td><td contenteditable="true" data-field="s2"></td></tr>
 <tr><td>3</td><td contenteditable="true" data-field="n3">عبدالعظيم العليوي</td><td contenteditable="true" data-field="j3">رائد النشاط</td><td contenteditable="true" data-field="s3"></td></tr>
@@ -56,9 +56,14 @@ const recommendationsBody=document.querySelector('#recommendations tbody');
 const rowSelect=document.getElementById('recommendation-select');
 const addButton=document.getElementById('add-recommendation');
 const deleteButton=document.getElementById('delete-recommendation');
-const fields=Array.from(document.querySelectorAll('[data-field]')).filter(el=>!recommendationsBody.contains(el));
+const attendeesBody=document.querySelector('#attendees tbody');
+const attendeeSelect=document.getElementById('attendee-select');
+const addAttendeeButton=document.getElementById('add-attendee');
+const deleteAttendeeButton=document.getElementById('delete-attendee');
+const fields=Array.from(document.querySelectorAll('[data-field]')).filter(el=>!recommendationsBody.contains(el)&&!attendeesBody.contains(el));
 const defaults=Object.fromEntries(fields.map(el=>[el.dataset.field,el.innerText]));
 const defaultRecommendations=Array.from(recommendationsBody.rows,row=>row.cells[1].innerText);
+const defaultAttendees=Array.from(attendeesBody.rows,row=>Array.from(row.cells).slice(1).map(cell=>cell.innerText));
 const draftKey='hisham-meeting-form-final-v2';
 const calendar=document.getElementById('meeting-calendar');
 function getRecommendations(){return Array.from(recommendationsBody.rows,row=>row.cells[1].innerText)}
@@ -84,20 +89,52 @@ function renderRecommendations(values){
  rowSelect.value='';
  refreshRowSelect();
 }
+function getAttendees(){return Array.from(attendeesBody.rows,row=>Array.from(row.cells).slice(1).map(cell=>cell.innerText))}
+function refreshAttendeeSelect(){
+ const previous=attendeeSelect.value;
+ attendeeSelect.replaceChildren(new Option('حدد الصف',''));
+ Array.from(attendeesBody.rows).forEach((row,i)=>attendeeSelect.add(new Option('الصف '+(i+1),String(i))));
+ attendeeSelect.value=previous;
+ attendeeSelect.disabled=!attendeesBody.rows.length;
+ deleteAttendeeButton.disabled=attendeeSelect.value==='';
+}
+function renderAttendees(values){
+ attendeesBody.replaceChildren();
+ values.forEach((value,i)=>{
+  const row=attendeesBody.insertRow();
+  row.insertCell().textContent=String(i+1);
+  ['الاسم','الوصف الوظيفي','التوقيع'].forEach((label,j)=>{
+   const cell=row.insertCell();
+   cell.setAttribute('contenteditable','plaintext-only');
+   cell.setAttribute('data-attendee','');
+   cell.setAttribute('aria-label',label+' للحاضر '+(i+1));
+   cell.innerText=String(Array.isArray(value)?value[j]??'':'');
+  });
+ });
+ attendeeSelect.value='';
+ refreshAttendeeSelect();
+}
 let initialRecommendations=defaultRecommendations;
+let initialAttendees=defaultAttendees;
 try{
  const saved=JSON.parse(localStorage.getItem(draftKey)||'null');
  if(saved&&typeof saved==='object'){
   fields.forEach(el=>{if(Object.prototype.hasOwnProperty.call(saved,el.dataset.field))el.innerText=saved[el.dataset.field]});
   initialRecommendations=Array.isArray(saved.recommendations)?saved.recommendations:defaultRecommendations.map((value,i)=>Object.prototype.hasOwnProperty.call(saved,'r'+(i+1))?saved['r'+(i+1)]:value);
+  initialAttendees=Array.isArray(saved.attendees)?saved.attendees:defaultAttendees.map((row,i)=>row.map((value,j)=>{
+   const key=['n','j','s'][j]+(i+1);
+   return Object.prototype.hasOwnProperty.call(saved,key)?saved[key]:value;
+  }));
  }
 }catch(e){}
 renderRecommendations(initialRecommendations);
+renderAttendees(initialAttendees);
 let saveTimer;
 function saveDraft(){
  clearTimeout(saveTimer);saveTimer=undefined;
  const values=Object.fromEntries(fields.map(el=>[el.dataset.field,el.innerText]));
  values.recommendations=getRecommendations();
+ values.attendees=getAttendees();
  try{localStorage.setItem(draftKey,JSON.stringify(values))}catch(e){}
 }
 function resetForm(){
@@ -105,6 +142,7 @@ function resetForm(){
   clearTimeout(saveTimer);saveTimer=undefined;
   fields.forEach(el=>el.innerText=defaults[el.dataset.field]);
   renderRecommendations(defaultRecommendations);
+  renderAttendees(defaultAttendees);
   calendar.value='';
   try{localStorage.removeItem(draftKey)}catch(e){}
  }
@@ -122,7 +160,20 @@ deleteButton.addEventListener('click',()=>{
  if(values[i].trim()&&!confirm('حذف التوصية رقم '+(i+1)+'؟'))return;
  values.splice(i,1);renderRecommendations(values);saveDraft();
 });
-document.addEventListener('input',e=>{if(!e.target.closest('[data-field],[data-recommendation]'))return;clearTimeout(saveTimer);saveTimer=setTimeout(saveDraft,250)});
+addAttendeeButton.addEventListener('click',()=>{
+ const values=getAttendees();values.push(['','','']);
+ renderAttendees(values);saveDraft();
+ attendeesBody.rows[values.length-1].cells[1].focus();
+});
+attendeeSelect.addEventListener('change',()=>{deleteAttendeeButton.disabled=attendeeSelect.value===''});
+deleteAttendeeButton.addEventListener('click',()=>{
+ if(attendeeSelect.value==='')return;
+ const i=Number(attendeeSelect.value),values=getAttendees();
+ if(!Number.isInteger(i)||i<0||i>=values.length)return;
+ if(values[i].some(value=>value.trim())&&!confirm('حذف الحاضر رقم '+(i+1)+'؟'))return;
+ values.splice(i,1);renderAttendees(values);saveDraft();
+});
+document.addEventListener('input',e=>{if(!e.target.closest('[data-field],[data-recommendation],[data-attendee]'))return;clearTimeout(saveTimer);saveTimer=setTimeout(saveDraft,250)});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.closest('.meeting-field'))e.preventDefault()});
 window.addEventListener('pagehide',()=>{if(saveTimer)saveDraft()});
 calendar.addEventListener('change',()=>{
